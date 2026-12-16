@@ -1,0 +1,23 @@
+name: Checkpoint and Slurm
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run checks
+        run: |
+          python -m unittest discover -s tests -p test_portable_slurm.py
+          PYTHONPATH=tests python -m unittest test_bundled_model.BundledModelTests.test_model_matches_manifest_and_checksum_file test_bundled_model.BundledModelTests.test_default_model_is_verified_without_network

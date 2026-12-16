@@ -2,6 +2,8 @@
 
 # PocketGPT
 
+[![Checkpoint and Slurm](https://github.com/qianrong0709/PocketGPT/actions/workflows/checks.yml/badge.svg?branch=master)](https://github.com/qianrong0709/PocketGPT/actions/workflows/checks.yml) · [Contributing](CONTRIBUTING.md)
+
 ### Structure–function conditioned molecular generation
 
 Code for **Structure–function conditioned molecular generation with PocketGPT enables prospective discovery of PARP1 inhibitors**.
