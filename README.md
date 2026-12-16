@@ -1,3 +1,5 @@
+![PocketGPT](.github/cover.jpg)
+
 # PocketGPT
 
 ### Structure–function conditioned molecular generation
@@ -9,6 +11,10 @@ Rong Qian, Jilong Duan, Xiaoping Liu, Wenxuan Wang, Tingfei Zhu, Dejun Jiang, Ji
 [Paper](https://doi.org/10.59717/j.xinn-drugdisc.2026.100028) · [Project page](https://qianrong0709.github.io/PocketGPT_Page/) · [中文说明](docs/README.zh-CN.md)
 
 PocketGPT generates molecular SMILES conditioned on protein pockets, molecular properties, fragments, and protein–ligand interaction fingerprints. It combines structural information with medicinal-chemistry targets in an autoregressive molecular language model, without explicitly constructing 3D ligand coordinates.
+
+**Start here** · [Run the pretrained model](#installation-and-model-usage) · [Training](#training) · [Citation](#citation)
+
+For a first run, use the Linux CPU example with a pocket PDB. The generator checkpoint is included. To encode a new pocket, follow the DeeplyTough setup below. The output is a set of SMILES strings. Evaluating binding poses requires a separate 3D workflow.
 
 ## Method
 
